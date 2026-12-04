@@ -8,7 +8,7 @@
 
 ### 1.1 Objetivo de la plataforma
 
-Esta investigación tiene como objetivo evaluar y justificar la selección del STM32F411CEU6 como unidad de procesamiento para una plataforma de hardware embebido, inicialmente orientada al desarrollo de una computadora de vuelo.
+Esta investigación tiene como objetivo evaluar y justificar la selección del STM32F411CEU6 como unidad de procesamiento para una plataforma de hardware.
 
 El análisis no se limita a las características individuales del microcontrolador. Busca determinar si su arquitectura, capacidad de procesamiento, recursos de memoria, periféricos y características eléctricas son adecuados para los requisitos del sistema.
 
