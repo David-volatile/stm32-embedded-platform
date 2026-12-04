@@ -6,7 +6,7 @@
 
 ## 1. Contexto del proyecto
 
-### 1.1 Objetivo de la plataforma
+## 1.1 Objetivo de la plataforma
 
 Esta investigación tiene como objetivo evaluar y justificar la selección del STM32F411CEU6 como unidad de procesamiento para una plataforma de hardware.
 
