@@ -15,3 +15,22 @@ El análisis no se limita a las características individuales del microcontrolad
 También se estudiarán sus limitaciones y las posibles soluciones arquitectónicas para ampliar las capacidades de la plataforma, incluyendo la integración de componentes externos y el uso de múltiples microcontroladores cuando resulte técnicamente conveniente.
 
 La selección deberá estar respaldada por documentación del fabricante, análisis de los requisitos y decisiones de diseño justificadas.
+
+## 1.2 Alcance y aplicaciones
+
+La plataforma estará orientada inicialmente al desarrollo de un sistema embebido para la adquisición de datos, el procesamiento de sensores y el control en tiempo real. Su primera aplicación será una computadora de vuelo experimental, en la que se trabajará con sensores inerciales y ambientales.
+
+El desarrollo estará basado en el microcontrolador STM32F411CEU6 e incluirá los circuitos necesarios para su funcionamiento, alimentación, programación, depuración y comunicación con componentes externos.
+
+El alcance inicial comprende:
+
+- Adquisición y procesamiento de datos provenientes de sensores.
+- Comunicación mediante interfaces SPI, I2C y UART.
+- Gestión de temporización y tareas periódicas.
+- Control de periféricos externos.
+- Posibilidad de comunicación con otros microcontroladores.
+- Exploración de mecanismos de supervisión y detección de errores.
+
+Aunque la plataforma tendrá como aplicación de referencia una computadora de vuelo, su desarrollo será experimental.
+
+En esta etapa, el objetivo es diseñar y validar el hardware en un entorno de laboratorio. El proceso también permitirá profundizar en los fundamentos del diseño electrónico, comprender la integración de los distintos componentes y adquirir criterios de diseño tanto para hardware como para firmware.
