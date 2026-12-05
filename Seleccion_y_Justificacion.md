@@ -34,3 +34,14 @@ El alcance inicial comprende:
 Aunque la plataforma tendrá como aplicación de referencia una computadora de vuelo, su desarrollo será experimental.
 
 En esta etapa, el objetivo es diseñar y validar el hardware en un entorno de laboratorio. El proceso también permitirá profundizar en los fundamentos del diseño electrónico, comprender la integración de los distintos componentes y adquirir criterios de diseño tanto para hardware como para firmware.
+
+## 1.3 Criterios de selección.
+
+La selección del microcontrolador se evaluará teniendo en cuenta distintos aspectos relacionados con los requisitos de la plataforma:
+
+**1**Capacidad de procesamiento
+**2**Memoria
+**3**Periféricos e interfaces
+**4**Características eléctricas
+**5**Integración física
+**6**Desarrollo y depuración
