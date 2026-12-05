@@ -45,3 +45,15 @@ La selección del microcontrolador se evaluará teniendo en cuenta distintos asp
 - Características eléctricas
 - Integración física
 - Desarrollo y depuración
+
+## 1.4 Documentación técnica y fuentes de información
+
+Las fuentes de información y la documentación técnica tendrán un papel importante en todas las etapas del diseño de la plataforma, desde la selección de componentes hasta el estudio de registros, periféricos y protocolos de comunicación.
+
+Las principales fuentes que se utilizarán serán:
+
+- **Datasheet:** para estudiar las características eléctricas, los límites de operación, el encapsulado, la distribución de pines y las especificaciones del dispositivo.
+- **Reference Manual:** para comprender la arquitectura interna, los registros, los periféricos y su configuración.
+- **Application Notes:** para consultar recomendaciones de diseño, ejemplos de implementación y criterios de integración del hardware.
+- **Documentación técnica de componentes externos:** para analizar sensores, circuitos de alimentación y otros dispositivos que formen parte de la plataforma.
+- **Documentación de herramientas de desarrollo:** para consultar los procedimientos de diseño, programación, depuración y validación.
