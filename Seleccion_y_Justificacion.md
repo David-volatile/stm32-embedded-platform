@@ -39,9 +39,9 @@ En esta etapa, el objetivo es diseñar y validar el hardware en un entorno de la
 
 La selección del microcontrolador se evaluará teniendo en cuenta distintos aspectos relacionados con los requisitos de la plataforma:
 
--**1**Capacidad de procesamiento
--**2**Memoria
--**3**Periféricos e interfaces
--**4**Características eléctricas
--**5**Integración física
--**6**Desarrollo y depuración
+- Capacidad de procesamiento
+- Memoria
+- Periféricos e interfaces
+- Características eléctricas
+- Integración física
+- Desarrollo y depuración
