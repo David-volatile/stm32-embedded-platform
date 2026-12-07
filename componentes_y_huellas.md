@@ -23,6 +23,7 @@ Los componentes se irán seleccionando según sus requisitos eléctricos y el es
 - La huella que trae KiCad probablemente sea `Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm`.
 - **Sin verificar:** nombre exacto, medidas y paso de pines contra el plano de ST (datasheet DS10314,
   sección de encapsulados).
+  
 *(ver `componentes_y_huellas.md` y `flight_computer.svg`)*
 
 ## 3.3 Cristal
