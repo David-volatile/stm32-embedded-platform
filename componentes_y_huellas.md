@@ -24,7 +24,7 @@ Los componentes se irán seleccionando según sus requisitos eléctricos y el es
 - **Sin verificar:** nombre exacto, medidas y paso de pines contra el plano de ST (datasheet DS10314,
   sección de encapsulados).
   
-*(ver `flight_computer.svg`)*
+*(ver `flight_computer.svg` o `README.md`)*
 
 ## 1.3 Cristal
 
