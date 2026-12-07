@@ -1,8 +1,8 @@
-## 3. Componentes y huellas del STM32F411
+## 1. Componentes y huellas del STM32F411
 
 Los componentes se irán seleccionando según sus requisitos eléctricos y el espacio disponible en la PCB. Las huellas se definirán una vez elegido cada modelo.
 
-### 3.1 Componentes de soporte del microcontrolador
+### 1.1 Componentes de soporte del microcontrolador
 
 | Función | Componente | Referencia | Huella | Estado |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Los componentes se irán seleccionando según sus requisitos eléctricos y el es
 | Capacitores del cristal | 22 pF (provisorios) | Según carga del cristal | `C_0603_1608Metric` | Calcular valor |
 | Programación (SWD) | Header de 4 pines | Esquemático | `PinHeader_1x04_P2.54mm_Vertical` | Verificar pines |
 
-## 3.2 Huella del microcontrolador (U2)
+## 1.2 Huella del microcontrolador (U2)
 
 - El símbolo es `STM32F411CEUx` y la huella muestra un pad central numerado 49 (GND), lo que sugiere el
   encapsulado UFQFPN-48. 
@@ -26,7 +26,7 @@ Los componentes se irán seleccionando según sus requisitos eléctricos y el es
   
 *(ver `componentes_y_huellas.md` y `flight_computer.svg`)*
 
-## 3.3 Cristal
+## 1.3 Cristal
 
 Los dos capacitores se calculan con la fórmula estándar C = 2 × (CL − Cparásita), donde CL es la capacidad de
 carga que pide el cristal. Con 22 pF el cristal tendría que pedir CL ≈ 15 pF (suponiendo ~4 pF parásitos).
