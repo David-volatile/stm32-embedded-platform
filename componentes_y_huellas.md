@@ -13,7 +13,7 @@ Los componentes se irán seleccionando según sus requisitos eléctricos y el es
 | Reset (NRST) | 100 nF | Nota AN4488 de ST | `C_0603_1608Metric` | Verificar conexión |
 | BOOT0 | Resistencia de 10 kΩ a GND | Esquemático de referencia | `R_0603_1608Metric` | Pendiente |
 | Cristal principal (HSE) | 8 MHz | Datasheet del STM32F411 | Según modelo elegido | Elegir cristal |
-| Capacitores del cristal | 22 pF (provisorios) | Según carga del cristal | `C_0603_1608Metric` | Calcular valor |
+| Capacitores del cristal | 12 pF (provisorios) | Según carga del cristal | `C_0603_1608Metric` | Calcular valor |
 | Programación (SWD) | Header de 4 pines | Esquemático | `PinHeader_1x04_P2.54mm_Vertical` | Verificar pines |
 
 ## 1.2 Huella del microcontrolador (U2)
@@ -29,5 +29,5 @@ Los componentes se irán seleccionando según sus requisitos eléctricos y el es
 ## 1.3 Cristal
 
 Los dos capacitores se calculan con la fórmula estándar C = 2 × (CL − Cparásita), donde CL es la capacidad de
-carga que pide el cristal. Con 22 pF el cristal tendría que pedir CL ≈ 15 pF (suponiendo ~4 pF parásitos).
+carga que pide el cristal. Con 12 pF, el cristal tendría que pedir CL ≈ 10 pF (suponiendo ~4 pF parásitos).
 Es un ejemplo, no una conclusión: hasta elegir el modelo, los 22 pF son provisorios.
