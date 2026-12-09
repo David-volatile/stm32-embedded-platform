@@ -1,6 +1,5 @@
 ## Esquemático
 
-![Esquemático](docs/esquematico.svg)
 
 ## Esquema de conexiones
 
