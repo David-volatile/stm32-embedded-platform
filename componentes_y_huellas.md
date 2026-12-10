@@ -31,3 +31,12 @@ Los componentes se irán seleccionando según sus requisitos eléctricos y el es
 Los dos capacitores se calculan con la fórmula estándar C = 2 × (CL − Cparásita), donde CL es la capacidad de
 carga que pide el cristal. Con 12 pF, el cristal tendría que pedir CL ≈ 10 pF (suponiendo ~4 pF parásitos).
 Es un ejemplo, no una conclusión: hasta elegir el modelo, los 22 pF son provisorios.
+
+
+### 1.4 Pendientes
+
+- [ ] Confirmar en *AN4488 los valores de VDD, VDDA, VCAP1 y NRST.
+- [ ] Confirmar si VBAT va directo a 3,3 V cuando no hay batería.
+- [ ] Elegir el cristal definitivo y calcular sus capacitores con su CL.
+- [ ] Confirmar en el datasheet que SWDIO es PA13 y SWCLK es PA14.
+- [ ] Decidir el modo de uso de BOOT0.
