@@ -1,6 +1,6 @@
 ## 1. Componentes y huellas del STM32F411
 
-Los componentes se irán seleccionando según sus requisitos eléctricos y el espacio disponible en la PCB. Las huellas se definirán una vez elegido cada modelo.
+Los componentes se irán seleccionando según sus requisitos eléctricos y el espacio disponible en la PCB. **Las huellas indicadas son provisorias hasta elegir cada modelo.**
 
 ### 1.1 Componentes de soporte del microcontrolador
 
